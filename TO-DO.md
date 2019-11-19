@@ -5,3 +5,4 @@ Podsumowanie spotkania 18/11/2019:
 - do ustalenia, czy da się podpiąć jakiegoś balbina i gallupa i zobaczyć co jeszcze
 - dokumentacja projektu
 - opis humanistyczny
+- ai do analityki
