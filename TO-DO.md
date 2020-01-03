@@ -17,3 +17,4 @@ Podsumowanie 03.01.2020
     - technilogie backend - Gustaw
     - technologie front - Konrad/Patryk
     - koncepcja testów - Dobromir
+**Check-up 07.01.2020**
