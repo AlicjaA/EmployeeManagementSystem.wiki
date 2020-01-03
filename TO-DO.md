@@ -7,3 +7,13 @@ Podsumowanie spotkania 18/11/2019:
 
 - do ustalenia, czy da się podpiąć jakiegoś balbina i gallupa i zobaczyć co jeszcze - Ala
 - ai do analityki*
+
+Podsumowanie 03.01.2020
+- interface CRUD dla front - Gustaw - postponed
+- front - Patryk/Konrad - postponed
+- dokumentacja - Ala
+- sprawozdanie:
+    - introduction - porównanie z rynkiem
+    - technilogie backend - Gustaw
+    - technologie front - Konrad/Patryk
+    - koncepcja testów - Dobromir
