@@ -1,1 +1,4 @@
-...
+# Technologie front-endowe
+
+## Czym jest front-end?
+Front-end to określenie warstwy wizualnej, które stosowane jest w odniesieniu do modelu, w którym warstwa logiki aplikacji odseparowana jest od warstwy wizualnej. Pojęcie front-end może określać warstwę abstrakcji, lecz można to doprecyzować jako określenie aplikacji, dzięki której użytkownik może komunikować się z warstwą udostępniającą dane i obsługującą logikę biznesową, zwaną back-endem. Termin ten stosowany jest zazwyczaj w dziedzinie projektowania aplikacji webowych, które opierają się na technologiach uruchamianych w przeglądarce użytkownika. Nowoczesne aplikacje front-endowe to aplikacje zbudowane na podstawie języka znaczników HTML, kaskadowych arkuszy stylów CSS oraz interpretowanego języka skryptowego JavaScript z wykorzystaniem zaawansowanych bibliotek. Z pojęciem front-end można również powiązać zagadnienia takie jak projektowanie interfejsu użytkownika (UI Design) oraz user experience (UX Design).
