@@ -46,5 +46,24 @@ Here are tables related to skills assessment. You can find here skills  required
 
 ## Business Logic
 
+It's a core of our application. 
+We used reverse engineering tool provided in .Net Core framework to create database tables representations. This process is called scaffolding. [https://docs.microsoft.com/en-us/ef/core/managing-schemas/scaffolding] 
+Here's an exaple of scaffolded Agencies table: 
+`    public partial class Agency
+    {
+        public Agency()
+        {
+            Range = new HashSet<Range>();
+        }
 
+        public int AgencyId { get; set; }
+        public string AgencyName { get; set; }
+
+        public virtual ICollection<Range> Range { get; set; }
+    }`
+
+Having every database object represented in .Net project we created a generic repository for managing database. 
+
+
+ 
 ## Web API
