@@ -9,14 +9,15 @@ We've chosen Microsoft's .Net Core platform over Oracle's Java. Following, for t
 The security is always a major concern for an open-source platform like Java as there is a lack of professional support.
 On the other hand, .Net is an all in all platform, so its security is the responsibility of Microsoft. It is efficient to offer all-time support to its enterprise clients. [https://towardsdatascience.com/java-vs-net-who-will-reign-in-the-future-1ea02c8f5a95]
 
-# Project part 
+# Project description part 
 Our back-end application can be divided into three parts:
 1. Database
 2. Business Logic
 3. Web API
 
 ## Database
-![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/master/Resources/Database%20diagram.png)
+![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Database%20diagram.png)
+
 
 ## Business Logic
 
