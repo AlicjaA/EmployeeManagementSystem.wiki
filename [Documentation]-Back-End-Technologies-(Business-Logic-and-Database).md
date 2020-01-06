@@ -11,6 +11,7 @@ On the other hand, .Net is an all in all platform, so its security is the respon
 
 # Project description part 
 Our back-end application can be divided into three parts:
+
 1. Database
 2. Business Logic
 3. Web API
@@ -18,12 +19,29 @@ Our back-end application can be divided into three parts:
 ## Database
 ![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Database%20diagram.png)
 
-Our database is divided into five parts: 
+While designing database we modeled after Adventure Works database [https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15]. 
+
+The database is divided into five parts: 
 * Logging part
 * Agencies part
 * Person part
 * Human Resources part
 * Skills part
+
+### Logging part
+Here are tables containing logs.
+
+### Agencies part
+Here are tables for works agencies and employee id ranges.
+
+### Person part
+Here are tables containing personal data like address, phone number or password. 
+
+### Human resources part 
+Here are tables related to employees and candidates data like job position, department, CV or employee notes. 
+
+### Skills part
+Here are tables related to skills assessment. You can find here skills  required for current position and skills that an employee has, both containing a level of those skills. 
 
 ## Business Logic
 
