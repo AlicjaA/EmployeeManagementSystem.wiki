@@ -18,6 +18,12 @@ Our back-end application can be divided into three parts:
 ## Database
 ![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Database%20diagram.png)
 
+Our database is divided into five parts: 
+* Logging part
+* Agencies part
+* Person part
+* Human Resources part
+* Skills part
 
 ## Business Logic
 
