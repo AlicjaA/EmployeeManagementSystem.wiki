@@ -15,6 +15,7 @@ Our back-end application can be divided into three parts:
 1. Database
 2. Business Logic
 3. Web API
+![Layers](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Backend%20layers.png)
 
 ## Database
 ![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Database%20diagram.png)
@@ -44,5 +45,6 @@ Here are tables related to employees and candidates data like job position, depa
 Here are tables related to skills assessment. You can find here skills  required for current position and skills that an employee has, both containing a level of those skills. 
 
 ## Business Logic
+
 
 ## Web API
