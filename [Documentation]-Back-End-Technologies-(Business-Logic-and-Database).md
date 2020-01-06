@@ -63,8 +63,52 @@ Here's an exaple of scaffolded Agencies table:
         public virtual ICollection<Range> Range { get; set; }
     }`
 
-Having every database object represented in .Net project we created a generic repository for managing database. 
+Having every database object represented in .Net project we created a generic repository for managing database CRUD operations. 
 
+`    public class RepositoryBase<T> : IRepositoryBase<T> where T : class
+    {
+        private readonly EmployeeManagementSystemContext _dbContext;
 
+        public RepositoryBase(EmployeeManagementSystemContext dbContext)
+        {
+            _dbContext = dbContext;
+        }
+
+        public virtual T GetById(int id)
+        {
+            return _dbContext.Set<T>().Find(id);
+        }
+
+        public virtual IEnumerable<T> List()
+        {
+            return _dbContext.Set<T>().AsEnumerable();
+        }
+
+        public virtual IEnumerable<T> List(System.Linq.Expressions.Expression<Func<T, bool>> predicate)
+        {
+            return _dbContext.Set<T>()
+                   .Where(predicate)
+                   .AsEnumerable();
+        }
+
+        public void Add(T entity)
+        {
+            _dbContext.Set<T>().Add(entity);
+            _dbContext.SaveChanges();
+        }
+
+        public virtual void Edit(T entity)
+        {
+            _dbContext.Entry(entity).State = EntityState.Modified;
+            _dbContext.SaveChanges();
+        }
+
+        public void Delete(T entity)
+        {
+            _dbContext.Set<T>().Remove(entity);
+            _dbContext.SaveChanges();
+        }
+    }
+`
  
 ## Web API
