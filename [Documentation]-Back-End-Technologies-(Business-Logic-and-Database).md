@@ -130,3 +130,5 @@ range: [ ]
 In future we plan to connect our application with 2 API's 
 1. Soft skills measurement API (eg. Galloup test)
 2. Hard skills measurement API (eg. LinkdedIn skills tests)
+
+Having those API's connected we'll be able to propose better assignment employees to a job position, based not only on their knowledge, but also taking into account their personality.
