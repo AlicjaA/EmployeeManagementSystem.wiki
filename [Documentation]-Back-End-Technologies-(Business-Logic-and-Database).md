@@ -49,7 +49,8 @@ Here are tables related to skills assessment. You can find here skills  required
 It's a core of our application. 
 We used reverse engineering tool provided in .Net Core framework to create database tables representations. This process is called scaffolding. [https://docs.microsoft.com/en-us/ef/core/managing-schemas/scaffolding] 
 Here's an exaple of scaffolded Agencies table: 
-`    public partial class Agency
+
+    `public partial class Agency
     {
         public Agency()
         {
