@@ -50,7 +50,7 @@ It's a core of our application.
 We used reverse engineering tool provided in .Net Core framework to create database tables representations. This process is called scaffolding. [https://docs.microsoft.com/en-us/ef/core/managing-schemas/scaffolding] 
 Here's an exaple of scaffolded Agencies table: 
 
-    `public partial class Agency
+    public partial class Agency
     {
         public Agency()
         {
@@ -61,11 +61,11 @@ Here's an exaple of scaffolded Agencies table:
         public string AgencyName { get; set; }
 
         public virtual ICollection<Range> Range { get; set; }
-    }`
+    }
 
-Having every database object represented in .Net project we created a generic repository for managing database CRUD operations. 
+Having every database object represented in .Net project we created a generic repository for managing database CRUD operations. [https://deviq.com/repository-pattern/]
 
-`    public class RepositoryBase<T> : IRepositoryBase<T> where T : class
+    public class RepositoryBase<T> : IRepositoryBase<T> where T : class
     {
         private readonly EmployeeManagementSystemContext _dbContext;
 
@@ -109,6 +109,19 @@ Having every database object represented in .Net project we created a generic re
             _dbContext.SaveChanges();
         }
     }
-`
+
+Usage of generic repository has grately reduced amount of code we needed to develop. Insead of creating one repository per table representing class, we have one repository and use it for every object. 
  
-## Web API
+Having developed a way to communicate with database we were able to proceed with web API
+
+## Web API (still under development)
+
+Is responsible for communicating with front-end layer of our app. 
+It consists of controllers, whose role is to forward communication between business logic and front-end layer. 
+It represents data as Json formatted strings, and accepts input data as Json formatted strings. For example calling for agency with Id = 5 will return following result: 
+
+{
+agencyId: 5,
+agencyName: "Testowa",
+range: [ ]
+}
