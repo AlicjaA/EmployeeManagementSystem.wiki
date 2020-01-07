@@ -11,16 +11,26 @@ SPA (Single-Page Application) to stosunkowo nowe podejście w tworzeniu aplikacj
 Wykorzystanie architektury SPA niesie za sobą szereg korzyści, takich jak chociażby lepszy odbiór aplikacji przez użytkownika, szybsza interakcja, odciążenie serwera (aktualizowane są jedynie fragmenty danych, nie ma potrzeby renderowania całej strony od nowa). Wadą tego rozwiązania jest konieczność pobrania stosunkowo dużych plików zawierających kod JavaScript (dotyczy to pierwszego załadowania strony). Z drugiej strony współczesne przeglądarki coraz lepiej obsługują tego typu strony, wykorzystując cache. Architektura SPA stosowana jest najczęściej w przypadku aplikacji użytkowych (np. B2B), natomiast MPA na stronach, gdzie istotnym czynnikiem jest optymalizacja pod kątem wyszukiwarek internetowych (SEO).
 
 ## Dlaczego nie klient desktopowy/mobilny?
-    // dostępność, PWA, wydajność
 Podczas realizowania zadania, można się zastanowić dlaczego nie zdecydowano się zbudować aplikacji desktopowej, czy też aplikacji mobilnej na system Android, iOS. Istnieją bowiem narzędzia, które usprawniłyby wydanie aplikacji na obydwa systemy (np. React Native, Xamarin). Problemem nadal pozostaje potrzeba stworzenia dodatkowo aplikacji dekstopowej. W związku z tym, przy realizacji projektu zdecydowano się na stworzenie aplikacji internetowej, która dostępna będzie niezależnie od platformy. Aplikacja wyświetlana w przeglądarce, dostosowana do urządzeń mobilnych poprzez wykorzystanie gotowych frameworków CSS, które pozwalają na prostą implementację widoków mobilnych. Kolejnym atutem aplikacji webowej jest dostępność oraz brak konieczności instalacji oprogramowania. Problemem może być tutaj jednak nieco gorsze odczucia i płynność przy korzystaniu z aplikacji, w porównaniu do wersji dekstopowej.
 
-Aby aplikacja była szeroko dostępna należy ją udostępnić na przeglądarkach internetowych, które w dzisiejszych czasach posiada prawie każdy. Aplikacja umieszczona w serwisie WWW jest zupełnie niezależna sprzętowo, oznacza to, że istnieje możliwośc uruchomienia jej również na urządzeniach mobilnych. Ponadto dzisiejsze aplikacje internetowe do złudzenia przypominają programy lokalne.
+<div style="text-align:center;margin:30px 0;">
+  <img width="220" src="https://i.imgur.com/W48h30E.png">
+</div>
+
+
+PWA (Progressive Web Apps) to pojęcie określające aplikację internetową, sprawiającą wrażenie działania jak aplikacja natywna. Aplikacja określona mianem PWA powinna być między innymi niezależna od sieci, progresywna, reagująca na działania użytkownika oraz bezpieczna. W celu zapewnienia wymienionych właściwości wykorzystywan są technologie service workers, local storage, push API, notifications API, reponsive web design.
 
 ## Dostępne technologie
-Najpopularniejsze dostępne technologie frontendowe to React, Angular i Vue. Pomimo, że ilość pozostałych frameworków jest znacznie większa to jednak tylko te trzy biorą górę nad innymi i z nich warto wybrać tego, z którym będziemy pracować. 
+Wymienione wcześniej założenia można spełnić ograniczając się do samego języka JavaScript. Tworzenie aplikacji SPA bez wykorzystania bibliotek byłoby uciążliwe i nieoptymalne. Społeczność zgromadzona wokół języka JavaScript jest duża, a liczba dostępnych bibliotek ciągle się zwiększa. Biblioteki JavaScript znajdują się w czołówce popularnych bibliotek wśród innych technologii.
+
+![](https://i.imgur.com/kRg2Wt8.png)
+
+Najpopularniejsze dostępne technologie frontendowe dla języka JavaScript to kolejno React, Angular i Vue. W zestawieniu znajduje się również jQuery, natomiast technologia ta uznawana jest przez społeczność jako przestarzała. Pomimo, że ilość pozostałych frameworków jest duża, to jednak ograniczymy się do tych najlepiej rozwiniętych i najpopularniejszych. Ważnym elementem jest również czy dana technologia nadal się rozwija. React, Angular oraz Vue są stale rozwijane i wokół nich zgromadzona jest duża społeczność. Wybrana technologia powinna być jak najbardziej elestyczna i skalowalna, tak aby umożliwić ewentualny rozwój aplikacji.
+
+
 
 ## Różnice pomiędzy technologiami
-Głównym elementem wyróżniającym Reacta od innych jest to, że jest jedynie biblioteką a nie pełnoprawnym frameworkiem.
+Głownymi technologiemi, które będzimy porównywać w tym punkcie będą React, Angular oraz Vue ze względu na ich wyższość nad innymi. Podstawowym elementem wyróżniającym Reacta od Vue oraz Angulara jest to, że jest jedynie biblioteką a nie pełnoprawnym frameworkiem. Reacta możemy uznać z framework dopiero wtedy kiedy weźmiemy pod uwagę react-router, flux, immutable itp. Jednak do działania Reacta rzeczy te nie są wymagane, dzięki temu technologia React posiada wysoką elestyczność przy integracji z bibliotekami czy innymi narzędziami. Natomiat jeżeli weźmiemy pod uwagę Angulara to jest on frameworkiem, który daje dobry początek na początku tworzenia aplikacji jednak aby zacząć poprawnie z niego korzystać należy dobrze poznać TrueScript oraz jego strukturę co nie jest już takie proste. Vue jest jednym z najprostrzych frameworków w tym zestawieniu. Pozwala na bezproblemowe utrzymanie kodu w czystości co jest szczególnie ważne dla małych zespołów oraz małych projektów. W sieci znajduje się masa odpowiedzi na popularne problemy przy użytkowniu Vue przez co próg wejścia jest stosunkowo niski. Aktualizacje Reacta czy Angulara nie należy się martwić ze względu na to, że jak do tej pory aktualizacje pojawiają się często i są rozbudowane. Ponadto obydwa frameworki należą do gigantów branży IT. Jeżeli chodzi o społeczność to zdecydowaną przwagę zdobywa React ze względu na to, że jest dostępny na rynku już 7 lat.
 
 ## Która technolgia została wybrana i dlaczego?
     // popularność, wsparcie, społeczność, poziom trudności, próg wejścia, aktualność
