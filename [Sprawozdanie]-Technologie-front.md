@@ -152,7 +152,7 @@ Zapytania do serwera wykonywane są przy użyciu biblioteki Axios. Uwierzytelnia
 Do zarządzania stanem aplikacji została wykorzystana biblioteka Redux oraz React Redux, która pozwala na wykorzystanie architektury Redux wraz z biblioteką React. W katalogu `reducers` zlokalizowano metody obsługujące akcje, które modyfikują stan aplikacji. Akcje wywoływane są z poziomu komponentów, natomiast zapytania do serwera kierowane są z poziomu akcji, co jest możliwe do osiągnięcia dzięki middleware. Biblioteka Redux Thunk pozwala na wykonywanie asynchronicznych zapytań do API z poziomu akcji.
 
 Przykład definicji akcji do pobierania listy pracowników:
-```javascript=
+```javascript
 const fetchUsers = () => async dispatch => {
   // Use dispatch using redux-thunk syntax
   dispatch({ type: 'FETCH_USERS_REQUEST' })
