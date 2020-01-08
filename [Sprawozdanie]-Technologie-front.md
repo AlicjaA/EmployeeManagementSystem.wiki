@@ -125,7 +125,7 @@ app
 Do nawigacji po aplikacji wykorzystano bibliotekę `react-router-dom`, która pozwala na przemieszczanie się pomiedzy stworzonymi komponentami w zależności od adresu URL podanego w przeglądarce. Przełączanie pomiędzy podstronami zrealizowane jest w języku JavaScript, nie ma więc konieczności na komunikację z serwerem.
 
 Poniżej przedstawiono deklarację adresów, pod którymi będą dostępne komponenty. Komponenty pełnią w tym przypadku rolę podstron.
-```javascript=
+```javascript
 import {
   Route,
   Switch,
