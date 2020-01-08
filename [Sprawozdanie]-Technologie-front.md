@@ -27,15 +27,146 @@ Wymienione wcześniej założenia można spełnić ograniczając się do samego 
 
 Najpopularniejsze dostępne technologie frontendowe dla języka JavaScript to kolejno React, Angular i Vue. W zestawieniu znajduje się również jQuery, natomiast technologia ta uznawana jest przez społeczność jako przestarzała. Pomimo, że ilość pozostałych frameworków jest duża, to jednak ograniczymy się do tych najlepiej rozwiniętych i najpopularniejszych. Ważnym elementem jest również czy dana technologia nadal się rozwija. React, Angular oraz Vue są stale rozwijane i wokół nich zgromadzona jest duża społeczność. Wybrana technologia powinna być jak najbardziej elestyczna i skalowalna, tak aby umożliwić ewentualny rozwój aplikacji.
 
-
-
 ## Różnice pomiędzy technologiami
-Głownymi technologiemi, które będzimy porównywać w tym punkcie będą React, Angular oraz Vue ze względu na ich wyższość nad innymi. Podstawowym elementem wyróżniającym Reacta od Vue oraz Angulara jest to, że jest jedynie biblioteką a nie pełnoprawnym frameworkiem. Reacta możemy uznać z framework dopiero wtedy kiedy weźmiemy pod uwagę react-router, flux, immutable itp. Jednak do działania Reacta rzeczy te nie są wymagane, dzięki temu technologia React posiada wysoką elestyczność przy integracji z bibliotekami czy innymi narzędziami. Natomiat jeżeli weźmiemy pod uwagę Angulara to jest on frameworkiem, który daje dobry początek na początku tworzenia aplikacji jednak aby zacząć poprawnie z niego korzystać należy dobrze poznać TrueScript oraz jego strukturę co nie jest już takie proste. Vue jest jednym z najprostrzych frameworków w tym zestawieniu. Pozwala na bezproblemowe utrzymanie kodu w czystości co jest szczególnie ważne dla małych zespołów oraz małych projektów. W sieci znajduje się masa odpowiedzi na popularne problemy przy użytkowniu Vue przez co próg wejścia jest stosunkowo niski. Aktualizacje Reacta czy Angulara nie należy się martwić ze względu na to, że jak do tej pory aktualizacje pojawiają się często i są rozbudowane. Ponadto obydwa frameworki należą do gigantów branży IT. Jeżeli chodzi o społeczność to zdecydowaną przwagę zdobywa React ze względu na to, że jest dostępny na rynku już 7 lat.
+Głownymi technologiami, które będziemy porównywać w tym punkcie będą React, Angular oraz Vue. Podstawowym elementem wyróżniającym Reacta na tle Angulara oraz Vue jest to, że jest jedynie biblioteką a nie pełnoprawnym frameworkiem. Angular dostarcza kompleksowych narzędzi do budowy rozbudowanych aplikacji, natomiast React jest wysoce skalowalny poprzez możliwość rozbudowy o dedykowane biblioteki. Vue charakteryzuje się najniższym progiem wejścia oraz uproszczoną strukturą, w większym stopniu wspiera budowę aplikacji niż determinuję jej strukturę.
+
+### React
+- aby być pełnoprawnym frameworkiem wymaga dołączenia dodatkowych bibliotek;
+- średni próg wejścia;
+- wykorzystuje virtual DOM;
+- umożliwia szybkie zbudowanie aplikacji dzięki Create React App;
+- wysoka popularność, ponad 70tyś wątków na stackoverflow;
+- dobrze skalowalny;
+- reużywalne komponenty;
+
+### Angular
+- wymaga znajomości TypeScript;
+- wysoki próg wejścia;
+- oparty o programowanie obiektowe;
+- dużo wbudowanych komponentów;
+- możliwość budowy bez użycia dodatkowych bibliotek;
+
+### Vue
+- wymaga podstawowej znajomości JS;
+- niski próg wejścia;
+- wysoka elastyczność;
+- wykorzystuje virtual DOM podobny do Reacta;
+- niewielkie rozmiary;
+- wysoka wydajność;
+- sporadyczne aktualizacje;
+- bibliotekę tworzy niewielki zespół;
+
+React może być traktowany jako pełnoprawny framework, jeśli rozpatrzymy go w połączeniu z bibliotekami react-router, redux, itd. Jednak do działania Reacta rzeczy te nie są wymagane, dzięki temu technologia ta posiada wysoką elestyczność przy integracji z bibliotekami czy innymi narzędziami. Natomiat Angulara jest frameworkiem, który daje dobry początek do tworzenia rozbudowanych aplikacji. Aby zacząć z niego poprawnie korzystać wymagana jest znajomość TypeScript. Vue jest jednym z najprostrzych frameworków w tym zestawieniu. Pozwala na bezproblemowe utrzymanie kodu w czystości, co jest szczególnie ważne dla małych zespołów oraz małych projektów. W sieci znajduje się dużo odpowiedzi na popularne problemy przy użytkowniu Vue, przez co próg wejścia jest stosunkowo niski. Częstotliwość aktualizacji Reacta i Angulara jest wysoka ze względu na to, że pracują nad nimi duże zespoły, a ponadto obydwa frameworki należą do gigantów branży IT.
 
 ## Która technolgia została wybrana i dlaczego?
-    // popularność, wsparcie, społeczność, poziom trudności, próg wejścia, aktualność
+Rozważając wszystkie za i przeciw, biorąc pod uwagę osobiste preferencje oraz dotychczasową znajomość, jako podstawę budowy aplikacji front-end został wybrany React. Biorąc pod uwagę stopień zaawansowania zespołu jak i projektu, zdaje się on słusznym wyborem.
 
-Biorąc pod uwagę czynniki opisane poniżej została wybrana technologia React. 
-Biblioteka React została stworzona w 2014 roku więc nie jest technologią najmłodszą lecz napewno jedną z najpopularniejszych wykorzystywanych w dzisiejszych czasach. Liczba projektów opartych na React-cie sięga blisko 120 tysięcy, co wskazuje na bogatą społeczność. Ponadto jet znacznie łatwiejszy do wykorzystania niż np Angular czy Vue gdyż jest jedynie biblioteką. Sprawia to, że próg wejścia jest znacznie niższy. Jako jeden z najczęściej wykorzystywanych frameworków jest często aktualizowany. 
-    
 ## Jak została zbudowana aplikacja
+Jako podstawę tworzenia aplikacji został wybrany React w wersji 16.12. Projekt został zbudowany przy użyciu narzędzia Create React App. Do zarządzania zależnościami wykorzystano menadżer pakietów Yarn, można również bez przeszkód wykorzystać NPM.
+
+### Struktura projektu
+
+```
+app
+├── package.json
+├── public
+│   ├── favicon.ico
+│   └── ...
+├── README.md
+├── src
+│   ├── actions
+│   ├── api.js
+│   ├── assets
+│   │   ├── images
+│   │   │   └── logo.png
+│   │   └── scss
+│   │       └── index.scss
+│   ├── components
+│   │   ├── main
+│   │   │   └── App
+│   │   │       ├── App.jsx
+│   │   │       └── index.jsx
+│   │   ├── modules
+│   │   │   ├── Aside
+│   │   │   │   ├── Aside.jsx
+│   │   │   │   ├── index.jsx
+│   │   │   │   └── Submenu
+│   │   │   │       ├── index.jsx
+│   │   │   │       └── Submenu.jsx
+│   │   │   ├── GuestRoute
+│   │   │   │   ├── GuestRoute.jsx
+│   │   │   │   └── index.jsx
+│   │   │   ├── ProtectedRoute
+│   │   │   │   ├── index.jsx
+│   │   │   │   └── ProtectedRoute.jsx
+│   │   │   ├── Search
+│   │   │   │   ├── index.jsx
+│   │   │   │   └── Search.jsx
+│   │   │   └── ...
+│   │   ├── views
+│   │   │   ├── Home
+│   │   │   │   ├── Home.jsx
+│   │   │   │   └── index.jsx
+│   │   │   └── SignIn
+│   │   │       ├── index.jsx
+│   │   │       └── SignIn.jsx
+│   │   └── ...
+│   ├── config.js
+│   ├── index.jsx
+│   ├── reducers
+│   │   ├── agencies.js
+│   │   ├── index.js
+│   │   └── session.js
+│   ├── serviceWorker.js
+│   └── store.js
+└── yarn.lock
+```
+### Nawigacja po aplikacji
+Do nawigacji po aplikacji wykorzystano bibliotekę `react-router-dom`, która pozwala na przemieszczanie się pomiedzy stworzonymi komponentami w zależności od adresu URL podanego w przeglądarce. Przełączanie pomiędzy podstronami zrealizowane jest w języku JavaScript, nie ma więc konieczności na komunikację z serwerem.
+
+Poniżej przedstawiono deklarację adresów, pod którymi będą dostępne komponenty. Komponenty pełnią w tym przypadku rolę podstron.
+```javascript=
+import {
+  Route,
+  Switch,
+  BrowserRouter,
+} from 'react-router-dom';
+
+const App = () => (
+    <BrowserRouter>
+      <Header />
+      <Switch>
+        <Route exact path="/" component={Home} />
+        <Route exact path="/employees" component={Employees} />
+        <Route exact path="/agencies" component={Agencies} />
+        // ...
+      </Switch>
+    </BrowserRouter>
+);
+```
+
+### Zapytania do API
+Zapytania do serwera wykonywane są przy użyciu biblioteki Axios. Uwierzytelnianie odbywa się poprzez dołączenie danych uwierzytelniających do zapytania Axios przy użyciu Axios Interceptors.
+
+### Zarządzanie stanem aplikacji
+Do zarządzania stanem aplikacji została wykorzystana biblioteka Redux oraz React Redux, która pozwala na wykorzystanie architektury Redux wraz z biblioteką React. W katalogu `reducers` zlokalizowano metody obsługujące akcje, które modyfikują stan aplikacji. Akcje wywoływane są z poziomu komponentów, natomiast zapytania do serwera kierowane są z poziomu akcji, co jest możliwe do osiągnięcia dzięki middleware. Biblioteka Redux Thunk pozwala na wykonywanie asynchronicznych zapytań do API z poziomu akcji.
+
+Przykład definicji akcji do pobierania listy pracowników:
+```javascript=
+const fetchUsers = () => async dispatch => {
+  // Use dispatch using redux-thunk syntax
+  dispatch({ type: 'FETCH_USERS_REQUEST' })
+
+  try {
+    const response = await axios.get('/api/users')
+    const { data } = response
+
+    dispatch({ type: 'FETCH_USERS_SUCCESS', data })
+  } catch (error) {
+    dispatch({ type: 'FETCH_USERS_FAILURE', error })
+  }
+}
+```
+
+### Podejście Atomic Design
+Do budowy struktury aplikacji planujemy wykorzystać podejście Atomic Design. W tym systemie projektowania interfejsu tworzone komponenty dzielone są na grupy, które odpowiadają budulcom występującym w rzeczywistości. Elementy interfejsu dzielone są na najmniejsze struktury, z których budowane są coraz większe grupy elementów. Przy takim podejściu cały interfejs budowany jest z wcześniej przygotowanych fragmentów. Pozwala to na ujednolicenie elementów aplikacji oraz wielokrotne wykorzystanie struktur, eliminując jednocześnie ich powielanie, co pozwala w prosty sposób wprowadzać w nich zmiany.
