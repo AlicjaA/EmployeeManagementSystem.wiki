@@ -23,11 +23,11 @@ Our back-end application can be divided into three parts:
 While designing database we modeled after Adventure Works database [https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15]. 
 
 The database is divided into five parts: 
-* Logging part
-* Agencies part
-* Person part
-* Human Resources part
-* Skills part
+* Logging part (grey rectangle)
+* Agencies part (yellow rectangle)
+* Person part (blue rectangle)
+* Human Resources part (purple rectangle)
+* Skills part (green rectangle)
 
 ### Logging part
 Here are tables containing logs.
