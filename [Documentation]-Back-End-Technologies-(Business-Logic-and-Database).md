@@ -127,6 +127,10 @@ range: [ ]
 }
 
 # Plans for future development
+There are still a few things to be done in our project. 
+* Authentication and authorisation business logic
+* Extended development of web API
+
 In future we plan to connect our application with 2 API's 
 1. Soft skills measurement API (eg. Galloup test)
 2. Hard skills measurement API (eg. LinkdedIn skills tests)
