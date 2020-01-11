@@ -8,7 +8,9 @@ In our project we are using unit tests  in two main reasons:
 1. Testing CRUD operations on database
 
 ![unit tests](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/unit%20testsPNG.PNG)
+
 Thanks to this tests we can be sure that database connection is working properly and every database table is properly mapped in business logic. 
+
 2. Testing validation errors (in development)
 
 Thanks to this tests we are sure that our system properly checks whether data to be inserted to database is valid.
