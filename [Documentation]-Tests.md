@@ -18,8 +18,8 @@ Thanks to this tests we are sure that our system properly checks whether data to
 # Automatic functional tests
 **Functional testing** is a quality assurance (QA) process and a type of black-box testing that bases its test cases on the specifications of the software component under test. Functions are tested by feeding them input and examining the output, and internal program structure is rarely considered (unlike white-box testing). Functional testing is conducted to evaluate the compliance of a system or component with specified functional requirements. Functional testing usually describes what the system does.
 
-In modern companies functional tests are run automatically by a software like **Selenium**.
-## Selenium
+Modern IT companies are using dedicated software to run automated functional tests.
+## Our approach - Selenium
 Selenium is designed to automate web browser interaction. It is primarily used to write scripts for actions users might take on your website, testing site functionality much faster than you could by hand. A short Selenium test might confirm that the browser can load a page at all, while a more complex test could automate an entire journey from log-in to a shopping cart.
 
 # Performance testing
