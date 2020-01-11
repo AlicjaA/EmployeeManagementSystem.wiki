@@ -1,5 +1,9 @@
-#Unit tests
+# Unit tests
 
-#Automatic functional tests
 
-#Performance testing
+
+# Automatic functional tests
+
+## Selenium... 
+
+# Performance testing
