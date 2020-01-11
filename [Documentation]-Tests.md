@@ -40,3 +40,11 @@ Although web page testing tools are helpful and can give you a quick overview of
 **Scalability Tests:** Scalability tests assess how well your application responds to increased workloads. Unlike spike tests, scalability tests involve gradually increasing workload while monitoring the effects on performance. You may also find that your resource usage fluctuates while the workload stays the same.
 
 **Volume Tests:** Also called flood tests, volume tests focus specifically on how your application performs while handling a large volume of data
+
+## Our approach
+
+We choose to use **Google Lighthouse** project to test our system.
+
+Lighthouse is an open-source, automated tool for improving the quality of web pages. You can run it against any web page, public or requiring authentication. It has audits for performance, accessibility, progressive web apps, SEO and more.
+
+![Google Lighthouse](https://developers.google.com/web/tools/lighthouse/images/cdt-report.png)
