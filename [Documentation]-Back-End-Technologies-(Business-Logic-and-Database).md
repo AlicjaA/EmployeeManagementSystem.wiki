@@ -17,11 +17,11 @@ Our back-end application can be divided into three parts:
 3. Web API
 ![Layers](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Backend%20layers.png)
 
-## Database
-![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Database%20diagram.png)
-
 ## Class diagram
 ![Class diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/ClassDiagram1.png)
+
+## Database
+![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Database%20diagram.png)
 
 While designing database we modeled after Adventure Works database [https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15]. 
 
