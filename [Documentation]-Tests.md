@@ -43,7 +43,7 @@ Although web page testing tools are helpful and can give you a quick overview of
 
 ## Our approach
 
-We choose to use **Google Lighthouse** project to test our system.
+We choose to use **Google Lighthouse** tool to test our system.
 
 Lighthouse is an open-source, automated tool for improving the quality of web pages. You can run it against any web page, public or requiring authentication. It has audits for performance, accessibility, progressive web apps, SEO and more.
 
