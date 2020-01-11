@@ -20,12 +20,12 @@ Thanks to this tests we are sure that our system properly checks whether data to
 ## Selenium... 
 
 # Performance testing
-##What is Performance Testing?
+## What is Performance Testing?
 In the context of web development, performance testing entails using software tools to simulate how an application runs under specific circumstances. Quantitative performance testing looks at metrics like response time while qualitative testing is concerned with scalability, stability, and interoperability.
 
 When the word “performance” is heard, most people immediately think of speed. Fast load times and response times are absolutely necessary these days, but you have to think about the bigger picture, which requires more than just clicking through all of your links to make sure they work. Just because everything works perfectly during production testing doesn’t mean that will be the case when your website is flooded with traffic.
 
-##Types of Performance Tests
+## Types of Performance Tests
 
 Although web page testing tools are helpful and can give you a quick overview of a website’s speed and overall performance, you should conduct a more thorough analysis using a variety of tests including:
 
