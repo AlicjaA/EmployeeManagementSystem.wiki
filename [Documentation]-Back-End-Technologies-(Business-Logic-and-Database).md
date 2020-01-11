@@ -20,6 +20,9 @@ Our back-end application can be divided into three parts:
 ## Database
 ![Database diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Database%20diagram.png)
 
+## Class diagram
+![Class diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/ClassDiagram1.png)
+
 While designing database we modeled after Adventure Works database [https://docs.microsoft.com/en-us/sql/samples/adventureworks-install-configure?view=sql-server-ver15]. 
 
 The database is divided into five parts: 
