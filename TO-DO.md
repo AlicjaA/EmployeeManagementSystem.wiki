@@ -16,6 +16,6 @@ Podsumowanie 03.01.2020
     - introduction - porównanie z rynkiem
     - technilogie backend - Gustaw
     - technologie front - Konrad/Patryk
-    - koncepcja testów - Dobromir
+    - koncepcja testów (unit testy (logika), selenium (logika + front), testy wydajnościowe) - Dobromir
 
 **Check-up 07.01.2020**
