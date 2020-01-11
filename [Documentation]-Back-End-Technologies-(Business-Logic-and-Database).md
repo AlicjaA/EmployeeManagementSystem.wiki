@@ -15,6 +15,9 @@ Our back-end application can be divided into three parts:
 1. Database
 2. Business Logic
 3. Web API
+
+## Components diagram
+//TO BE REPLACED
 ![Layers](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Backend%20layers.png)
 
 ## Class diagram
