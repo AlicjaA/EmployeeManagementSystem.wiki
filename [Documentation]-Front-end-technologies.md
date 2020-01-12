@@ -64,7 +64,7 @@ Considering all pros and cons, taking into account personal preferences and prev
 ## How the application was built
 React version 16.12 was chosen as the base for creating the application. The project was built using Create React App tool. For dependencies management Yarn package manager was used, NPM can also be used without any problems.
 
-![](https://imgur.com/50y0IBk)
+![](https://i.imgur.com/50y0IBk.png)
 
 ### Project structure
 
