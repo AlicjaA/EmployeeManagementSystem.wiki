@@ -23,4 +23,4 @@ Every user with role employee is provided with possibility to take part in learn
 Moreover in order to providing structure to appraisal meetings managers and employees user roles can document the meeting summaries and results by notes functionality - mentioned above on the main diagram. Every note is visible both to the manager and employee and can be comment by them.
 
 ## Reporting Feature
-In our development plans we are focused on providing state-of-art analytics tool for employees - job position matching, job position accuracy measurement as well as standard HR reports (eg. courses taken, assessment score). We are planing to include AI to enhance employee job fitting with both performance and skills .
+In our development plans we are focused on providing state-of-art analytics tool for employees - job position matching, job position accuracy measurement as well as standard HR reports (eg. courses taken, assessment score). We are planning to include AI to enhance employee job fitting with both performance and skills .
