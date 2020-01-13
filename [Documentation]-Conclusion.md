@@ -1,0 +1,4 @@
+The application we've developed is still mostly in conceptual stage. 
+There is still a lot to develop further, nevertheless our concept is unique comparing to nowadays market. 
+We hope that our software will enhance promotion (both vertical and horizontal) process and fill a gap in communication between managers and IT engineers. What follows are: 
+Firstly employees suited for a position not only by their hard-skills but also soft-skills. Secondly employees finally being able to communicate effectively with their managers which will lead to better job satisfaction. Both factors will improve employee retention which is an important case in current employee-oriented job market.  
