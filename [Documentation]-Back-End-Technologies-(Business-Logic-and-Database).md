@@ -17,8 +17,7 @@ Our back-end application can be divided into three parts:
 3. Web API
 
 ## Components diagram
-//TO BE REPLACED
-![Layers](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/Backend%20layers.png)
+![Layers](https://github.com/AlicjaA/EmployeeManagementSystem/blob/master/documentation/ems_diagrams/ComponentDiagram.jpg)
 
 ## Class diagram
 ![Class diagram](https://github.com/AlicjaA/EmployeeManagementSystem/blob/backend/Resources/ClassDiagram1.png)
