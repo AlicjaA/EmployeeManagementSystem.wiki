@@ -14,9 +14,13 @@ According to the fact, that in IT work environment line managers are consider to
 Nowadays most IT companies and IT departments take advantage of Job Agencies offering IT professionals who temporary extends delivering ability. Following this trend we provide functionality to manage Agences and their employees. 
 ![UseCaseAgencies](https://github.com/AlicjaA/EmployeeManagementSystem/blob/master/documentation/ems_diagrams/Manage%20Work%20Agencies/Manage%20Work%20Agencies%20UseCase%20Diagram.jpg)
 
+## Learning and Assessment Feature
+
+Every user with role employee is provided with possibility to take part in learning. We are planning to connect with Linkedin Learning Api for course access and reporting and Linkedin Test Score Api for skills assessment.
+
 ## Appraisal Meeting Feature
  
 Moreover in order to providing structure to appraisal meetings managers and employees user roles can document the meeting summaries and results by notes functionality - mentioned above on the main diagram. Every note is visible both to the manager and employee and can be comment by them.
 
 ## Reporting Feature
-Our solution 
+In our development plans we are focused on providing state-of-art analytics tool for employee - job position matching, job position accuracy measure as well as standard HR reports (eg. courses taken, assessment score).  We plan to employ machine learning to enhance employee succesfull performance and sills job fitting.
