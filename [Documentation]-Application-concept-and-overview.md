@@ -8,10 +8,15 @@ Every skill assigned to the job position is described by the level of mastery, w
 Skills are also used to describe employee competency.
 ![UseCaseEmployee](https://github.com/AlicjaA/EmployeeManagementSystem/blob/master/documentation/ems_diagrams/Manage%20Employees/Manage%20Employees%20UseCase%20Diagram.jpg)
 According to the fact, that in IT work environment line managers are consider to be more able to assess employee skills than HR, in this model HR worker is responsible for registering new employee in the system, but skills can be assigned to employee by managers or as a result of passing competency test by the employee (assess skills).
-**\\dodać o agencjach**
 
-## Appraisal Meeting Faeture
+## Job Agencies Management 
+
+Nowadays most IT companies and IT departments take advantage of Job Agencies offering IT professionals who temporary extends delivering ability. Following this trend we provide functionality to manage Agences and their employees. 
+![UseCaseAgencies](https://github.com/AlicjaA/EmployeeManagementSystem/blob/master/documentation/ems_diagrams/Manage%20Work%20Agencies/Manage%20Work%20Agencies%20UseCase%20Diagram.jpg)
+
+## Appraisal Meeting Feature
  
-Moreover in order to providing structure to appraisal meetings managers and employees user roles can document the meeting summaries and results by notes functionality. Every note is visible both to the manager and employee and can be comment by them.
+Moreover in order to providing structure to appraisal meetings managers and employees user roles can document the meeting summaries and results by notes functionality - mentioned above on the main diagram. Every note is visible both to the manager and employee and can be comment by them.
 
 ## Reporting Feature
+Our solution 
