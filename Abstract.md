@@ -1,0 +1,2 @@
+Nowadays there is plenty of general purpose employee management systems designed to meet the needs of HR Departments, but the character of IT work positions are more focused on hard skills than in business units.
+We propose an employee management system for small and medium IT enterprises and IT departments, based on skill management and appraisal meeting facilitation, which fulfill specific needs of IT employees management. 
