@@ -1,1 +1,1 @@
-According to the literature concerning IT employee management and our experience as an IT workers we see **the need of new approach to IT workers management system, based on skills-management and providing frame to manager-employee communication and appraisal**. 
+According to the literature concerning IT employee management and our experience as an IT workers we see **a need for new approach to IT workers management system, based on skills-management and providing frame to manager-employee communication and appraisal**. 
